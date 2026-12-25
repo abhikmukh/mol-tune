@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "molecule-finetune"
+version = "0.1.0"
+description = "LoRA fine-tuning for molecular property prediction on SMILES data"
+requires-python = ">=3.10"
+dependencies = [
+  "accelerate>=0.34",
+  "datasets>=3.0",
+  "huggingface-hub>=0.25",
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "peft>=0.13",
+  "rdkit>=2024.3.5",
+  "scikit-learn>=1.5",
+  "torch>=2.4",
+  "transformers>=4.45",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+
+[tool.setuptools.packages.find]
+include = ["molecule_ft*"]
+
